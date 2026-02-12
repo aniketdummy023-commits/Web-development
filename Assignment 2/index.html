@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Name Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .form-container,
+        .results-container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        select {
+            cursor: pointer;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus,
+        input[type="date"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        input.error,
+        textarea.error,
+        select.error {
+            border-color: #e74c3c;
+        }
+
+        input.success,
+        textarea.success,
+        select.success {
+            border-color: #27ae60;
+        }
+
+        .error-message {
+            color: #e74c3c;
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+
+        .success-message {
+            color: #27ae60;
+            font-size: 13px;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .validation-rules {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .validation-rules h3 {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .validation-rules ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .validation-rules li {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .validation-rules li::before {
+            content: "•";
+            position: absolute;
+            left: 5px;
+            color: #667eea;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .radio-label {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            font-weight: normal;
+        }
+
+        .radio-label input[type="radio"] {
+            margin-right: 6px;
+            cursor: pointer;
+        }
+
+        .radio-label span {
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* Results Display Styles */
+        .results-container {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .results-container.show {
+            display: block;
+        }
+
+        .results-container h2 {
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .results-content {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .result-item {
+            display: flex;
+            padding: 12px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .result-item:last-child {
+            border-bottom: none;
+        }
+
+        .result-label {
+            font-weight: 600;
+            color: #667eea;
+            min-width: 140px;
+            margin-right: 15px;
+        }
+
+        .result-value {
+            color: #333;
+            flex: 1;
+        }
+
+        .reset-button {
+            width: 100%;
+            padding: 14px;
+            background: #fff;
+            color: #667eea;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .reset-button:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .form-container.hide {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>Registration Form</h1>
+
+
+        <form id="nameForm">
+            <!-- Name Field -->
+            <div class="form-group">
+                <label for="nameInput">Full Name *</label>
+                <input type="text" id="nameInput" name="name" placeholder="Enter your full name (e.g., John Doe)">
+                <div id="nameError" class="error-message"></div>
+                <div id="nameSuccess" class="success-message">Valid name!</div>
+            </div>
+
+            <!-- Mobile Number Field -->
+            <div class="form-group">
+                <label for="mobileInput">Mobile Number *</label>
+                <input type="text" id="mobileInput" name="mobile" placeholder="Enter 10 digit mobile number"
+                    maxlength="10">
+                <div id="mobileError" class="error-message"></div>
+                <div id="mobileSuccess" class="success-message">Valid mobile number!</div>
+            </div>
+
+            <!-- Password Field -->
+            <div class="form-group">
+                <label for="passwordInput">Password *</label>
+                <input type="password" id="passwordInput" name="password"
+                    placeholder="Enter password (min 8 chars, 1 special char [@#$])">
+                <div id="passwordError" class="error-message"></div>
+                <div id="passwordSuccess" class="success-message">Valid password!</div>
+            </div>
+
+            <!-- Address Field -->
+            <div class="form-group">
+                <label for="addressInput">Address *</label>
+                <textarea id="addressInput" name="address" rows="3" placeholder="Enter your address"></textarea>
+                <div id="addressError" class="error-message"></div>
+                <div id="addressSuccess" class="success-message">Valid address!</div>
+            </div>
+
+            <!-- City Dropdown -->
+            <div class="form-group">
+                <label for="cityInput">City *</label>
+                <select id="cityInput" name="city">
+                    <option value="">Select City</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Pune" selected>Pune</option>
+                    <option value="Delhi">Delhi</option>
+                </select>
+                <div id="cityError" class="error-message"></div>
+                <div id="citySuccess" class="success-message">Valid city!</div>
+            </div>
+
+            <!-- Hobbies Field -->
+            <div class="form-group">
+                <label for="hobbiesInput">Hobbies</label>
+                <input type="text" id="hobbiesInput" name="hobbies" placeholder="E.g., Reading, Sports, Music">
+                <div id="hobbiesError" class="error-message"></div>
+                <div id="hobbiesSuccess" class="success-message">Valid hobbies!</div>
+            </div>
+
+            <!-- Gender Field -->
+            <div class="form-group">
+                <label>Gender *</label>
+                <div class="radio-group">
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="male" id="genderMale">
+                        <span>Male</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="female" id="genderFemale">
+                        <span>Female</span>
+                    </label>
+                    <label class="radio-label">
+                        <input type="radio" name="gender" value="other" id="genderOther">
+                        <span>Other</span>
+                    </label>
+                </div>
+                <div id="genderError" class="error-message"></div>
+                <div id="genderSuccess" class="success-message">Valid selection!</div>
+            </div>
+
+            <!-- Date of Birth Field -->
+            <div class="form-group">
+                <label for="dobInput">Date of Birth * (Age must be 18-60 years)</label>
+                <input type="date" id="dobInput" name="dob">
+                <div id="dobError" class="error-message"></div>
+                <div id="dobSuccess" class="success-message">Valid age!</div>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- Results Display -->
+    <div class="results-container" id="resultsContainer">
+        <h2>Submitted Information</h2>
+        <div class="results-content" id="resultsContent">
+            <!-- Results will be populated here by JavaScript -->
+        </div>
+        <button onclick="resetForm()" class="reset-button">Submit Another Response</button>
+    </div>
+
+    <script src="form.js"></script>
+</body>
+
+</html>

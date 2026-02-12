@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evening Snacks - DailyDish</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body class="bg-light">
+    <!-- Navigation - Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="breakfast.html">
+                <span class="brand-text">DailyDish</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="breakfast.html">Breakfast</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="lunch.html">Lunch</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="snacks.html">Evening Snacks</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="dinner.html">Dinner</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Bootstrap Utilities -->
+    <section class="hero-section bg-dark text-white text-center py-5 position-relative">
+        <div class="container position-relative z-1">
+            <div class="hero-content py-4">
+                <h1 class="display-4 fw-bold mb-3">Evening Snacks</h1>
+                <p class="lead fs-5">Perfect tea-time treats for your 4pm chai break</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Grid - Bootstrap Grid & Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Recipe Card 1 - Bootstrap Card Component -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&h=400&fit=crop"
+                                alt="Samosa" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Samosa</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Crispy triangular pastries filled with spiced potatoes and peas, served with tamarind
+                                chutney
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">45 mins</span>
+                                <span class="badge rounded-pill">Crispy</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Make dough with flour, oil, and water</li>
+                                <li>Prepare spiced potato-pea filling</li>
+                                <li>Shape into cones and fill</li>
+                                <li>Deep fry until golden and crispy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1767114915965-7abe87d7c7d8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cGFrb3JhfGVufDB8fDB8fHww"
+                                alt="Pakora" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Mix Veg Pakora</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Crispy fritters made with gram flour batter and assorted vegetables, perfect for
+                                monsoons
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">25 mins</span>
+                                <span class="badge rounded-pill">Monsoon Special</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Mix besan with spices and water</li>
+                                <li>Add chopped vegetables to batter</li>
+                                <li>Deep fry spoonfuls until golden</li>
+                                <li>Serve hot with mint chutney</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/1329213718/photo/vada-pav.webp?a=1&b=1&s=612x612&w=0&k=20&c=nFSSNL37Rtl6brmMOMiBfaZy0itNgBEO2dnK5I1FlGU="
+                                alt="Vada Pav" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Vada Pav</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Mumbai's iconic street food - spiced potato fritter in a soft bun with chutneys
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">30 mins</span>
+                                <span class="badge rounded-pill">Street Food</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Make spiced mashed potato mixture</li>
+                                <li>Coat in besan batter and deep fry</li>
+                                <li>Prepare green and tamarind chutneys</li>
+                                <li>Assemble in pav with chutneys and garlic chutney</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/2154971502/photo/famous-gujrati-snack-dhokla-made-with-gram-flour-and-sugar-syrup-decorated-with-mint-and.webp?a=1&b=1&s=612x612&w=0&k=20&c=MacEDJlATPi0-ztKaDwBRJxq4k9KPKI6MhZwEoZdQeg="
+                                alt="Dhokla" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Khaman Dhokla</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Soft, spongy steamed gram flour cakes tempered with mustard seeds and curry leaves
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">35 mins</span>
+                                <span class="badge rounded-pill">Gujarati</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Mix besan batter with eno and spices</li>
+                                <li>Steam in greased pan until spongy</li>
+                                <li>Prepare tempering with mustard, curry leaves</li>
+                                <li>Pour over dhokla and garnish with coriander</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/2234618163/photo/dahi-puri-chat-indian-snack-dahi-batata-puri.webp?a=1&b=1&s=612x612&w=0&k=20&c=3_8Kjwi2_Nkn4SKYVDB4VnG1u5jl7ZkdehuGC0aNaxk="
+                                alt="Bhel Puri" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Bhel Puri</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Tangy Mumbai chaat with puffed rice, sev, vegetables, and sweet-spicy chutneys
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">15 mins</span>
+                                <span class="badge rounded-pill">Tangy</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Mix puffed rice with chopped vegetables</li>
+                                <li>Add tamarind and green chutneys</li>
+                                <li>Top with sev and roasted peanuts</li>
+                                <li>Serve immediately for crunch</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 6 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/1314329942/photo/goal-gappa-or-pani-puri.webp?a=1&b=1&s=612x612&w=0&k=20&c=gipl8gjcid4yNp9cIjVEvhyAFdlFyplwGXYgRv0jdoI="
+                                alt="Pani Puri" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Pani Puri</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Crispy hollow puris filled with spiced potato and tangy mint-tamarind water
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">40 mins</span>
+                                <span class="badge rounded-pill">Popular</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Prepare spiced mint and tamarind water</li>
+                                <li>Make potato-chickpea filling</li>
+                                <li>Fry semolina puris until crispy</li>
+                                <li>Fill puris and pour flavored water</li>
+                                <li>Eat immediately for best experience</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Bootstrap Utilities -->
+    <footer class="footer bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 opacity-75">&copy; 2026 DailyDish. Bringing delicious recipes to your table.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinner Recipes - DailyDish</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body class="bg-light">
+    <!-- Navigation - Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="breakfast.html">
+                <span class="brand-text">DailyDish</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="breakfast.html">Breakfast</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="lunch.html">Lunch</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="snacks.html">Evening Snacks</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="dinner.html">Dinner</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Bootstrap Utilities -->
+    <section class="hero-section bg-dark text-white text-center py-5 position-relative">
+        <div class="container position-relative z-1">
+            <div class="hero-content py-4">
+                <h1 class="display-4 fw-bold mb-3">Indian Dinner</h1>
+                <p class="lead fs-5">Rich and flavorful traditional dinners to end your day</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Grid - Bootstrap Grid & Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Recipe Card 1 - Bootstrap Card Component -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&h=400&fit=crop"
+                                alt="Butter Chicken" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Butter Chicken</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Tender chicken in velvety tomato-butter gravy with cream and fenugreek leaves
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">60 mins</span>
+                                <span class="badge rounded-pill">Classic</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Marinate chicken in yogurt and spices</li>
+                                <li>Grill or pan-fry chicken pieces</li>
+                                <li>Make smooth tomato-cashew gravy</li>
+                                <li>Add butter, cream, kasuri methi</li>
+                                <li>Simmer chicken in gravy until rich</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/1170374664/photo/dal-makhani-at-dark-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=CxRNblIaxTCF50g4oeCQ9exy1wHkQ1eaxj9wzKbaheQ="
+                                alt="Dal Makhani" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Dal Makhani</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Creamy black lentils slow-cooked with butter, cream, and aromatic spices overnight
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">120 mins</span>
+                                <span class="badge rounded-pill">Rich</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Soak and pressure cook black lentils</li>
+                                <li>Simmer for hours until creamy</li>
+                                <li>Make tomato-ginger-garlic base</li>
+                                <li>Add cream, butter, and kasuri methi</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&h=400&fit=crop"
+                                alt="Rogan Josh" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Rogan Josh</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Kashmiri lamb curry with aromatic spices, yogurt, and vibrant red color
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">90 mins</span>
+                                <span class="badge rounded-pill">Kashmiri</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Marinate lamb in yogurt and spices</li>
+                                <li>Cook onions until deep golden</li>
+                                <li>Add lamb and brown well</li>
+                                <li>Simmer with Kashmiri spices until tender</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGFuZWVyJTIwdGlra2F8ZW58MHx8MHx8fDA%3D"
+                                alt="Paneer Tikka Masala" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Paneer Tikka Masala</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Grilled paneer cubes in rich tomato-onion gravy with bell peppers and spices
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">50 mins</span>
+                                <span class="badge rounded-pill">Vegetarian</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Marinate paneer and peppers in spiced yogurt</li>
+                                <li>Grill until charred and smoky</li>
+                                <li>Prepare creamy tomato-cashew gravy</li>
+                                <li>Add grilled paneer and simmer</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1567982047351-76b6f93e38ee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmlzaCUyMGN1cnJ5fGVufDB8fDB8fHww"
+                                alt="Fish Curry" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Goan Fish Curry</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Coastal fish curry with coconut milk, tamarind, and Goan spices
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">35 mins</span>
+                                <span class="badge rounded-pill">Coastal</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Marinate fish with turmeric and salt</li>
+                                <li>Make coconut-tamarind base gravy</li>
+                                <li>Add Goan curry spices and simmer</li>
+                                <li>Gently add fish and cook until done</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipe Card 6 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm recipe-card">
+                        <div class="recipe-image-container overflow-hidden">
+                            <img src="https://media.istockphoto.com/id/968505648/photo/indian-food-or-indian-curry-in-a-copper-brass-serving-bowl-with-bread-or-roti.webp?a=1&b=1&s=612x612&w=0&k=20&c=zwscnY2M-18M3h2UbtJzGVsvQxMMKGemlL8qs55xMyM="
+                                alt="Kadai Paneer" class="card-img-top recipe-image">
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title recipe-title mb-2">Kadai Paneer</h5>
+                            <p class="card-text recipe-description text-muted mb-3 flex-grow-1">
+                                Cottage cheese with bell peppers in spicy tomato gravy with crushed coriander
+                            </p>
+                            <div class="d-flex gap-2 flex-wrap">
+                                <span class="badge rounded-pill">40 mins</span>
+                                <span class="badge rounded-pill">Spicy</span>
+                            </div>
+                        </div>
+                        <div class="recipe-steps p-3">
+                            <h6 class="recipe-steps-title fw-semibold mb-2">Quick Steps:</h6>
+                            <ul class="recipe-steps-list list-unstyled mb-0 small">
+                                <li>Roast and crush coriander-chili kadai masala</li>
+                                <li>Sauté onions, peppers, and tomatoes</li>
+                                <li>Add kadai masala and cook</li>
+                                <li>Mix in paneer and garnish with coriander</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Bootstrap Utilities -->
+    <footer class="footer bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0 opacity-75">&copy; 2026 DailyDish. Bringing delicious recipes to your table.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
